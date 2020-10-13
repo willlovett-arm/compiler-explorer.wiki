@@ -44,7 +44,7 @@ index 7f0a7f6..6984b56 100644
 Build and run docker:
 ```
 docker build -t ce:v1 compiler-explorer-image/clang
-docker run -it -p 80:80 -v ~/src/compiler-explorer-dev/infra:/infra -v ~/src/compiler-explorer-dev/built-compilers:/opt/compiler-explorer -v ~/src/compiler-explorer-dev/compiler-explorer:/compiler-explorer ce:v1
+docker run -it -p 10240:10240 -v ~/src/compiler-explorer-dev/infra:/infra -v ~/src/compiler-explorer-dev/built-compilers:/opt/compiler-explorer -v ~/src/compiler-explorer-dev/compiler-explorer:/compiler-explorer ce:v1
 ```
 
 From within the docker instance, download some compilers:
